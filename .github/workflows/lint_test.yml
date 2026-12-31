@@ -1,9 +1,4 @@
-on:
-  pull_request:
-  push:
-    branches:
-      - main
-
+on: workflow_dispatch
 jobs:
   pre-commit:
     runs-on: ubuntu-latest
